@@ -28,3 +28,7 @@
 - Kết quả xử lý tệp: Đã xem nội dung, đếm dòng, tìm mã `SV03`, sắp xếp danh sách, sao chép `sinhvien_backup.txt` và cập nhật quyền `640` cho `sinhvien.txt`.
 - Kết quả chạy Shell Script: Script `thongke.sh` chạy thành công, hiển thị số lượng/danh sách sinh viên và xuất báo cáo ra `result/baocao.txt`.
 - Kết quả phân quyền: Quyền của `data/sinhvien.txt` đã chuyển thành `640` (chủ sở hữu đọc/ghi, nhóm chỉ đọc, người khác không có quyền).
+## 5. Kết quả Git và GitHub
+- Repository: BaiTapLinux_GitHub
+- Số lượng commit: 2
+- Đường dẫn GitHub: https://github.com/oba-athi/BaiTapLinux_GitHub
