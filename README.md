@@ -3,12 +3,12 @@
 ## 1. Thông tin sinh viên
 - Họ tên: Phạm Thị Thái Bảo
 - Mã sinh viên: 2400589
-- Lớp: K4818CNTT
+- Lớp: K4818-CNTT1
 - Học phần: Linux và lập trình mã nguồn mở
 
 ## 2. Môi trường thực hành
 - Hệ điều hành: Ubuntu
-- Phiên bản: Ubuntu (xem chi tiết bằng `lsb_release -a`)
+- Phiên bản: Ubuntu 26.04.01 LTS
 - Git version: 2.53.0
 ## 3. Các lệnh Linux đã sử dụng
 - `mkdir -p`: Tạo thư mục gốc và các thư mục con cùng lúc.
