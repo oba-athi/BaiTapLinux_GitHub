@@ -1,0 +1,12 @@
+## 3. Các lệnh Linux đã sử dụng
+- `mkdir -p`: Tạo thư mục gốc và các thư mục con cùng lúc.
+- `touch`: Tạo các tệp tin trống theo cấu trúc yêu cầu.
+- `nano`: Mở trình soạn thảo văn bản để nhập nội dung cho tệp.
+- `ls -R` / `tree`: Hiển thị cấu trúc cây thư mục và các tệp bên trong.
+- `cat data/sinhvien.txt`: Hiển thị toàn bộ nội dung của tệp `sinhvien.txt`.
+- `wc -l data/sinhvien.txt`: Đếm tổng số dòng có trong tệp `sinhvien.txt`.
+- `grep "SV03" data/sinhvien.txt`: Tìm kiếm và lọc ra dòng chứa sinh viên có mã `SV03`.
+- `sort data/sinhvien.txt`: Sắp xếp danh sách sinh viên theo thứ tự tăng dần của mã sinh viên.
+- `cp data/sinhvien.txt data/sinhvien_backup.txt`: Sao chép tệp `sinhvien.txt` sang một bản dự phòng mới tên là `sinhvien_backup.txt`.
+- `ls -l data/sinhvien.txt`: Xem thông tin chi tiết và quyền truy cập hiện tại của tệp.
+- `chmod 640 data/sinhvien.txt`: Thay đổi quyền truy cập tệp thành `640` (chủ sở hữu có quyền đọc và ghi `rw-`, nhóm chỉ có quyền đọc `r--`, người dùng khác không có quyền `---`).
